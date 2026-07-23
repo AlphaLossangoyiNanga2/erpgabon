@@ -1,0 +1,13 @@
+Item Code,Item Name,Item Group,Default Unit of Measure,Maintain Stock,Standard Selling Rate,Description
+MAT-001,PC Portable HP ProBook,Matériel Informatique,Nos,1,650000,Ordinateur portable professionnel HP ProBook 15 pouces
+MAT-002,PC de Bureau Dell OptiPlex,Matériel Informatique,Nos,1,550000,Ordinateur de bureau Dell OptiPlex avec écran 22 pouces
+MAT-003,Imprimante Multifonction HP LaserJet,Matériel Informatique,Nos,1,250000,Imprimante laser multifonction (impression scan copie)
+MAT-004,Caméra de Surveillance IP,Matériel Informatique,Nos,1,85000,Caméra IP HD vision nocturne pour vidéosurveillance
+MAT-005,Onduleur 1500VA,Matériel Informatique,Nos,1,120000,Onduleur UPS 1500VA - protection contre les coupures de courant
+MAT-006,Routeur WiFi Professionnel,Matériel Informatique,Nos,1,95000,Routeur WiFi double bande pour PME
+SVC-001,Installation Windows 11,Services Informatiques,Nos,0,25000,Installation et configuration complète de Windows 11
+SVC-002,Réparation PC,Services Informatiques,Nos,0,35000,Diagnostic et réparation d ordinateur (hors pièces)
+SVC-003,Maintenance Informatique Mensuelle,Services Informatiques,Nos,0,150000,Contrat de maintenance préventive mensuelle PME
+SVC-004,Installation Réseau et Câblage,Services Informatiques,Nos,0,200000,Installation de réseau local et câblage structuré
+SVC-005,Installation Vidéosurveillance,Services Informatiques,Nos,0,180000,Installation et paramétrage d un système de vidéosurveillance
+SVC-006,Formation Bureautique,Services Informatiques,Nos,0,100000,Formation d une journée aux outils bureautiques (par groupe)

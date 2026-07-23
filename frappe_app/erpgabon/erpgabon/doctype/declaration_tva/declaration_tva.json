@@ -1,0 +1,28 @@
+{
+  "doctype": "DocType",
+  "name": "Declaration TVA",
+  "module": "ERPGabon",
+  "is_submittable": 1,
+  "autoname": "format:TVA-{periode}-{####}",
+  "fields": [
+    {"fieldname": "entreprise", "fieldtype": "Link", "options": "Company",
+     "label": "Entreprise", "reqd": 1},
+    {"fieldname": "periode", "fieldtype": "Data", "label": "Période (AAAA-MM)", "reqd": 1},
+    {"fieldname": "section_montants", "fieldtype": "Section Break", "label": "Montants"},
+    {"fieldname": "chiffre_affaires_total", "fieldtype": "Currency", "label": "Chiffre d'affaires total (XAF)", "read_only": 1},
+    {"fieldname": "base_taxable_18", "fieldtype": "Currency", "label": "Base taxable 18% (XAF)", "read_only": 1},
+    {"fieldname": "tva_collectee", "fieldtype": "Currency", "label": "TVA collectée (XAF)", "read_only": 1},
+    {"fieldname": "operations_exonerees", "fieldtype": "Currency", "label": "Opérations exonérées (XAF)", "read_only": 1},
+    {"fieldname": "tva_deductible", "fieldtype": "Currency", "label": "TVA déductible (XAF)", "read_only": 1},
+    {"fieldname": "tva_nette", "fieldtype": "Currency", "label": "TVA nette à payer (XAF)", "read_only": 1},
+    {"fieldname": "section_transmission", "fieldtype": "Section Break", "label": "Télédéclaration DGI"},
+    {"fieldname": "statut_transmission", "fieldtype": "Select",
+     "options": "Brouillon\nTransmise\nAcceptée\nRejetée", "label": "Statut", "default": "Brouillon"},
+    {"fieldname": "numero_accuse", "fieldtype": "Data", "label": "N° accusé de réception", "read_only": 1},
+    {"fieldname": "date_transmission", "fieldtype": "Date", "label": "Date de transmission", "read_only": 1}
+  ],
+  "permissions": [
+    {"role": "Accounts Manager", "read": 1, "write": 1, "create": 1, "submit": 1},
+    {"role": "Accounts User", "read": 1}
+  ]
+}

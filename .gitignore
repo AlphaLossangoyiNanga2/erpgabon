@@ -1,0 +1,16 @@
+# Secrets — ne JAMAIS committer
+.env
+*.env
+
+# Artefacts locaux
+archive_declarations.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
