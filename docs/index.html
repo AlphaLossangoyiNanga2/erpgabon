@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ERPGabon — L'ERP souverain du Gabon</title>
+<meta name="description" content="ERPGabon : progiciel de gestion intégré pour les entreprises gabonaises et de la CEMAC. Conformité SYSCOHADA/OHADA, TVA DGI, API ouverte, socle open source. Zéro coût de licence.">
+<style>
+  :root{
+    --vert:#009e60; --jaune:#fcd116; --bleu:#3a75c4;
+    --encre:#10241b; --fond:#f7faf8; --carte:#ffffff; --gris:#5b6f64;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--fond);color:var(--encre);line-height:1.6}
+  .bande{height:6px;display:flex}
+  .bande div{flex:1}
+  .bande .v{background:var(--vert)} .bande .j{background:var(--jaune)} .bande .b{background:var(--bleu)}
+  header{background:linear-gradient(135deg,#0c3b26 0%,#009e60 100%);color:#fff;padding:72px 24px 64px;text-align:center}
+  header h1{font-size:3.2rem;letter-spacing:-1px}
+  header h1 span{color:var(--jaune)}
+  header p.slogan{font-size:1.35rem;margin-top:12px;opacity:.95}
+  header p.sub{max-width:680px;margin:18px auto 0;opacity:.85}
+  .badge{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 14px;font-size:.85rem;margin-bottom:18px}
+  main{max-width:1040px;margin:0 auto;padding:0 24px}
+  section{padding:56px 0}
+  h2{font-size:1.7rem;margin-bottom:26px;text-align:center}
+  h2::after{content:"";display:block;width:64px;height:4px;background:var(--jaune);margin:10px auto 0;border-radius:2px}
+  .cartes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .carte{background:var(--carte);border-radius:14px;padding:26px;box-shadow:0 2px 12px rgba(16,36,27,.07);border-top:4px solid var(--vert)}
+  .carte h3{font-size:1.1rem;margin-bottom:10px}
+  .carte p{color:var(--gris);font-size:.95rem}
+  .carte.lien{border-top-color:var(--bleu);transition:transform .15s}
+  .carte.lien:hover{transform:translateY(-3px)}
+  .carte.lien a.btn{display:inline-block;margin-top:14px;background:var(--bleu);color:#fff;text-decoration:none;padding:9px 18px;border-radius:8px;font-size:.9rem;font-weight:600}
+  .carte.lien a.btn:hover{background:#2c5e9e}
+  .note{font-size:.8rem;color:var(--gris);margin-top:10px}
+  pre.archi{background:#0c2018;color:#c8e6d5;border-radius:14px;padding:26px;overflow-x:auto;font-size:.85rem;line-height:1.5}
+  .phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .phase{background:var(--carte);border-radius:14px;padding:24px;box-shadow:0 2px 12px rgba(16,36,27,.07)}
+  .phase .num{display:inline-block;width:34px;height:34px;border-radius:50%;background:var(--vert);color:#fff;text-align:center;line-height:34px;font-weight:700;margin-bottom:10px}
+  .phase:nth-child(2) .num{background:var(--jaune);color:var(--encre)}
+  .phase:nth-child(3) .num{background:var(--bleu)}
+  .phase p{color:var(--gris);font-size:.92rem}
+  footer{background:#0c2018;color:#cfe0d6;padding:40px 24px;text-align:center;margin-top:40px}
+  footer a{color:var(--jaune);text-decoration:none}
+  footer .small{font-size:.8rem;opacity:.7;margin-top:14px}
+  @media(max-width:600px){header h1{font-size:2.3rem}}
+</style>
+</head>
+<body>
+<div class="bande"><div class="v"></div><div class="j"></div><div class="b"></div></div>
+
+<header>
+  <div class="badge">Défi Kimba Connect · Progiciel de Gestion administrative</div>
+  <h1>ERP<span>Gabon</span></h1>
+  <p class="slogan">L'ERP souverain du Gabon et de la CEMAC</p>
+  <p class="sub">Construit sur un socle open source éprouvé mondialement, sans aucun coût de licence.<br>
+  Comptabilité SYSCOHADA · Fiscalité DGI · Paie CNSS/CNAMGS · Mobile Money · API ouverte</p>
+</header>
+
+<main>
+  <section>
+    <h2>Pourquoi ERPGabon ?</h2>
+    <div class="cartes">
+      <div class="carte">
+        <h3>🇬🇦 Souveraineté numérique</h3>
+        <p>Code source livré, auditable, hébergeable au Gabon (sur site ou datacenter local).
+        Licence MIT : aucune dépendance à un éditeur étranger, aucun verrouillage propriétaire.</p>
+      </div>
+      <div class="carte">
+        <h3>📋 Conformité locale native</h3>
+        <p>Plan comptable SYSCOHADA (OHADA), TVA 18 % et télédéclaration DGI, franc CFA (XAF),
+        interface 100 % en français, calendrier fiscal gabonais, paie CNSS/CNAMGS.</p>
+      </div>
+      <div class="carte">
+        <h3>💰 Zéro licence, 100 % valeur</h3>
+        <p>Chaque franc CFA investi finance la localisation gabonaise, la formation et le support —
+        pas la réinvention d'un grand livre comptable ni des licences étrangères.</p>
+      </div>
+      <div class="carte">
+        <h3>🔗 Interconnexion par API</h3>
+        <p>Chaque objet de gestion — devis, facture client, bon de commande, écriture comptable,
+        fiche de paie — est exposé en API REST sécurisée. Connexion aux plateformes de l'État,
+        aux banques et au Mobile Money : l'interopérabilité par conception.</p>
+      </div>
+      <div class="carte">
+        <h3>🏢 Toutes tailles, tous secteurs</h3>
+        <p>Multi-entreprises, multi-sites et multi-secteurs : commerce, banque et microfinance,
+        logistique, hôtellerie-restauration, écoles et administrations — de la TPE de Libreville
+        au groupe régional CEMAC, en SaaS mutualisé ou en instance dédiée.</p>
+      </div>
+      <div class="carte">
+        <h3>🛠️ Construit et personnalisé localement</h3>
+        <p>Une plateforme entièrement personnalisable (Python / JavaScript) : les ingénieurs et
+        spécialistes gabonais conçoivent eux-mêmes les applications métiers et les contenus
+        locaux, au lieu de dépendre de la feuille de route d'un éditeur étranger.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Démonstrations en ligne</h2>
+    <div class="cartes">
+      <div class="carte lien">
+        <h3>🖥️ ERPGabon — environnement de démonstration</h3>
+        <p>L'ERP complet en action : factures en XAF, plan comptable SYSCOHADA, TVA 18 %,
+        tableaux de bord. Accès jury sur demande ou via le dossier de candidature.</p>
+        <a class="btn" href="https://erpnext-nanga-consulting.z.frappe.cloud" target="_blank" rel="noopener">Ouvrir la démo</a>
+      </div>
+      <div class="carte lien">
+        <h3>⚙️ API ERPGabon en direct</h3>
+        <p>Testez vous-même : génération de la déclaration de TVA depuis le Grand Livre,
+        télédéclaration DGI simulée avec accusé de réception, balance SYSCOHADA,
+        encaissement Airtel Money.</p>
+        <a class="btn" href="https://erpgabon.onrender.com/docs" target="_blank" rel="noopener">Ouvrir la console API</a>
+        <p class="note">Hébergement de démonstration : la première requête peut prendre ~30 secondes.</p>
+      </div>
+      <div class="carte lien">
+        <h3>📦 Code source</h3>
+        <p>Connecteur API, plan comptable SYSCOHADA importable, données de démonstration,
+        squelette de l'application Frappe — transparence totale.</p>
+        <a class="btn" href="https://github.com/AlphaLossangoyiNanga2/erpgabon" target="_blank" rel="noopener">Voir sur GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Architecture</h2>
+<pre class="archi">
+  Systèmes tiers — DGI · Airtel Money · banques · plateformes de l'État
+          ▲  ▼   REST / JSON · jetons d'API · journal d'audit
+  ┌─────────────────────────────────────────────┐
+  │      ERPGabon API Connector  (passerelle)   │
+  └─────────────────────────────────────────────┘
+          ▲  ▼   API REST native (/api/resource · /api/method)
+  ┌─────────────────────────────────────────────┐
+  │   ERPGabon — socle ERP open source (MIT)    │
+  │   SYSCOHADA · TVA 18% · XAF · français      │
+  │   + application « erpgabon » (localisation) │
+  └─────────────────────────────────────────────┘
+     Hébergement : SaaS · sur site · datacenter souverain au Gabon
+</pre>
+  </section>
+
+  <section>
+    <h2>Feuille de route</h2>
+    <div class="phases">
+      <div class="phase">
+        <div class="num">1</div>
+        <h3>Démonstrateur</h3>
+        <p>Socle configuré pour le Gabon (SYSCOHADA, TVA, XAF) + connecteur API public.
+        <strong>C'est ce que vous voyez aujourd'hui.</strong></p>
+      </div>
+      <div class="phase">
+        <div class="num">2</div>
+        <h3>Industrialisation</h3>
+        <p>Application Frappe « erpgabon » installable : déclarations TVA natives dans l'ERP,
+        workflows, paie CNSS/CNAMGS complète, barème IRPP, pilote avec des entreprises gabonaises.</p>
+      </div>
+      <div class="phase">
+        <div class="num">3</div>
+        <h3>Déploiement à l'échelle</h3>
+        <p>Connecteurs réels (DGI, Airtel/Moov Money, banques), hébergement souverain,
+        formation et certification, extension CEMAC.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>Challenges &amp; Performances Consultants</strong> — Libreville, Gabon</p>
+  <p>Alpha Lossangoyi-Nanga · Expert Technique ERP &amp; Business Intelligence</p>
+  <p style="margin-top:10px"><a href="mailto:a.lossangoyi@gmail.com">a.lossangoyi@gmail.com</a> ·
+     <a href="https://www.linkedin.com/in/alphalossangoyi/" target="_blank" rel="noopener">LinkedIn</a> ·
+     <a href="https://github.com/AlphaLossangoyiNanga2" target="_blank" rel="noopener">GitHub</a></p>
+  <p class="small">ERPGabon est une distribution indépendante construite sur les logiciels open source
+  ERPNext et Frappe Framework (marques de Frappe Technologies Pvt. Ltd.). Données de démonstration fictives.</p>
+</footer>
+
+<div class="bande"><div class="v"></div><div class="j"></div><div class="b"></div></div>
+</body>
+</html>
