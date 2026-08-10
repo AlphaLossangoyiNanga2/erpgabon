@@ -5,6 +5,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ERPGabon — L'ERP souverain du Gabon</title>
 <meta name="description" content="ERPGabon : progiciel de gestion intégré pour les entreprises gabonaises et de la CEMAC. Conformité SYSCOHADA/OHADA, TVA DGI, API ouverte, socle open source. Zéro coût de licence.">
+<link rel="canonical" href="https://erpgabon.com/">
+<meta property="og:title" content="ERPGabon — L'ERP souverain du Gabon">
+<meta property="og:description" content="Socle open source, code source livré, hébergeable au Gabon. SYSCOHADA, fiscalité DGI, paie CNSS, Mobile Money, API ouverte. Sans coût de licence.">
+<meta property="og:url" content="https://erpgabon.com/">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="website">
+
+<!--
+  ===========================================================================
+  LIENS PUBLICS — les seuls endroits à modifier dans ce fichier.
+  ===========================================================================
+  ÉTAT AU 07/08/2026
+  ✅ Domaine        : erpgabon.com (Cloudflare) — EN LIGNE
+  ✅ Dépôt GitHub   : https://github.com/ERPGabon/erpgabon — organisation créée
+  ❌ DÉMO ERP       : essai Frappe Cloud EXPIRÉ, le bouton « Ouvrir la démo »
+                      ne fonctionne PAS. Abonnement $5/mois + restauration,
+                      puis remplacer l'URL (chercher "OUVRIR LA DÉMO").
+                      Cible : https://demo.erpgabon.com
+  ⏳ API            : encore sur Render (chercher "CONSOLE API").
+                      Cible : https://api.erpgabon.com
+  ⏳ CONTACT        : encore l'adresse Gmail dans le pied de page.
+                      Basculer sur contact@erpgabon.com une fois la boîte active.
+  ⟦À COMPLÉTER⟧     : téléphone Libreville · page LinkedIn entreprise C&P
+  ===========================================================================
+-->
+
 <style>
   :root{
     --vert:#009e60; --jaune:#fcd116; --bleu:#3a75c4;
@@ -45,13 +71,35 @@
   footer a{color:var(--jaune);text-decoration:none}
   footer .small{font-size:.8rem;opacity:.7;margin-top:14px}
   @media(max-width:600px){header h1{font-size:2.3rem}}
+  /* Bandeau facture électronique */
+  .alerte-fe{background:linear-gradient(135deg,#0c3b26,#155e3d);color:#fff;border-radius:16px;padding:30px 28px;margin-top:8px}
+  .alerte-fe .tag{display:inline-block;background:var(--jaune);color:var(--encre);font-weight:700;font-size:.78rem;border-radius:999px;padding:3px 12px;margin-bottom:12px;letter-spacing:.4px}
+  .alerte-fe h3{font-size:1.35rem;margin-bottom:10px}
+  .alerte-fe p{opacity:.92;font-size:.97rem;max-width:860px}
+  .alerte-fe strong{color:var(--jaune)}
+  /* Diagramme d'architecture */
+  .archi{display:flex;flex-direction:column;align-items:center;gap:0}
+  .archi-box{width:100%;max-width:760px;border-radius:14px;padding:18px 22px;text-align:center;box-shadow:0 2px 12px rgba(16,36,27,.08)}
+  .archi-box h4{font-size:1.02rem;margin-bottom:8px}
+  .archi-box p.role{font-size:.82rem;opacity:.85;margin-bottom:10px}
+  .niv-ext{background:#fff;border:2px dashed #b9cdc2}
+  .niv-ext h4{color:var(--gris)}
+  .niv-api{background:var(--bleu);color:#fff}
+  .niv-erp{background:linear-gradient(135deg,#0c3b26,#009e60);color:#fff}
+  .niv-hosting{background:#fff;border:2px solid #dfe9e3}
+  .niv-hosting h4{color:var(--gris);font-size:.88rem;margin:0}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+  .chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 13px;font-size:.8rem}
+  .niv-ext .chip{background:#eef5f0;border-color:#cfe0d5;color:var(--encre)}
+  .niv-hosting .chip{background:#eef5f0;border-color:#cfe0d5;color:var(--encre)}
+  .archi-lien{display:flex;flex-direction:column;align-items:center;padding:6px 0;color:var(--gris);font-size:.78rem;line-height:1.25}
+  .archi-lien .fleches{font-size:1.15rem;color:var(--vert);letter-spacing:6px}
 </style>
 </head>
 <body>
 <div class="bande"><div class="v"></div><div class="j"></div><div class="b"></div></div>
 
 <header>
-  <div class="badge">Défi Kimba Connect · Progiciel de Gestion administrative</div>
   <h1>ERP<span>Gabon</span></h1>
   <p class="slogan">L'ERP souverain du Gabon et de la CEMAC</p>
   <p class="sub">Construit sur un socle open source éprouvé mondialement, sans aucun coût de licence.<br>
@@ -99,12 +147,23 @@
   </section>
 
   <section>
+    <div class="alerte-fe">
+      <span class="tag">NOUVEAU</span>
+      <h3>La facture électronique normalisée</h3>
+      <p>ERPGabon est prêt pour la facture électronique normalisée : numérotation automatique
+      et infalsifiable des factures, piste d'audit complète, transmission à l'administration
+      par API — avec l'objectif d'une <strong>homologation DGI</strong>.</p>
+    </div>
+  </section>
+
+  <section>
     <h2>Démonstrations en ligne</h2>
     <div class="cartes">
       <div class="carte lien">
         <h3>🖥️ ERPGabon — environnement de démonstration</h3>
         <p>L'ERP complet en action : factures en XAF, plan comptable SYSCOHADA, TVA 18 %,
         tableaux de bord. Accès jury sur demande ou via le dossier de candidature.</p>
+        <!-- OUVRIR LA DÉMO — URL à remplacer après restauration du site (essai expiré) -->
         <a class="btn" href="https://erpnext-nanga-consulting.z.frappe.cloud" target="_blank" rel="noopener">Ouvrir la démo</a>
       </div>
       <div class="carte lien">
@@ -112,6 +171,7 @@
         <p>Testez vous-même : génération de la déclaration de TVA depuis le Grand Livre,
         télédéclaration DGI simulée avec accusé de réception, balance SYSCOHADA,
         encaissement Airtel Money.</p>
+        <!-- CONSOLE API -->
         <a class="btn" href="https://erpgabon.onrender.com/docs" target="_blank" rel="noopener">Ouvrir la console API</a>
         <p class="note">Hébergement de démonstration : la première requête peut prendre ~30 secondes.</p>
       </div>
@@ -119,27 +179,92 @@
         <h3>📦 Code source</h3>
         <p>Connecteur API, plan comptable SYSCOHADA importable, données de démonstration,
         squelette de l'application Frappe — transparence totale.</p>
-        <a class="btn" href="https://github.com/AlphaLossangoyiNanga2/erpgabon" target="_blank" rel="noopener">Voir sur GitHub</a>
+        <!-- DÉPÔT GITHUB (1/2) -->
+        <a class="btn" href="https://github.com/ERPGabon/erpgabon" target="_blank" rel="noopener">Voir sur GitHub</a>
       </div>
     </div>
   </section>
 
   <section>
     <h2>Architecture</h2>
-<pre class="archi">
-  Systèmes tiers — DGI · Airtel Money · banques · plateformes de l'État
-          ▲  ▼   REST / JSON · jetons d'API · journal d'audit
-  ┌─────────────────────────────────────────────┐
-  │      ERPGabon API Connector  (passerelle)   │
-  └─────────────────────────────────────────────┘
-          ▲  ▼   API REST native (/api/resource · /api/method)
-  ┌─────────────────────────────────────────────┐
-  │   ERPGabon — socle ERP open source (MIT)    │
-  │   SYSCOHADA · TVA 18% · XAF · français      │
-  │   + application « erpgabon » (localisation) │
-  └─────────────────────────────────────────────┘
-     Hébergement : SaaS · sur site · datacenter souverain au Gabon
-</pre>
+    <svg viewBox="0 0 880 660" xmlns="http://www.w3.org/2000/svg" role="img"
+         aria-label="Architecture ERPGabon" style="width:100%;max-width:880px;display:block;margin:0 auto;background:#ffffff;border:1px solid #e3ece6;border-radius:16px">
+      <defs>
+        <marker id="fd" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+          <path d="M1,1 L8,4.5 L1,8" fill="none" stroke="#7d938a" stroke-width="1.4"/>
+        </marker>
+        <marker id="fu" markerWidth="9" markerHeight="9" refX="2" refY="4.5" orient="auto">
+          <path d="M8,1 L1,4.5 L8,8" fill="none" stroke="#7d938a" stroke-width="1.4"/>
+        </marker>
+      </defs>
+      <style>
+        .t1{font:600 15px 'Segoe UI',sans-serif;fill:#22332b}
+        .t2{font:400 12px 'Segoe UI',sans-serif;fill:#6b7d72}
+        .t3{font:500 13px 'Segoe UI',sans-serif;fill:#22332b}
+        .lbl{font:400 12px 'Segoe UI',sans-serif;fill:#7d938a}
+        .grp{font:600 12px 'Segoe UI',sans-serif;fill:#7d938a;letter-spacing:1px}
+        .bx{fill:#ffffff;stroke:#c3d4ca;stroke-width:1.3;rx:10}
+      </style>
+
+      <!-- Niveau 1 : écosystème externe -->
+      <text x="80" y="48" class="grp">ÉCOSYSTÈME EXTERNE</text>
+      <rect x="60" y="60" width="760" height="72" rx="12" fill="none" stroke="#c3d4ca" stroke-width="1.3" stroke-dasharray="6 5"/>
+      <rect x="84" y="76" width="164" height="42" class="bx" rx="8"/>
+      <text x="166" y="102" text-anchor="middle" class="t3">DGI · télédéclaration</text>
+      <rect x="268" y="76" width="164" height="42" class="bx" rx="8"/>
+      <text x="350" y="96" text-anchor="middle" class="t3">Mobile Money</text>
+      <text x="350" y="111" text-anchor="middle" class="t2">Airtel · Moov</text>
+      <rect x="452" y="76" width="164" height="42" class="bx" rx="8"/>
+      <text x="534" y="102" text-anchor="middle" class="t3">Banques</text>
+      <rect x="636" y="76" width="164" height="42" class="bx" rx="8"/>
+      <text x="718" y="102" text-anchor="middle" class="t3">Plateformes de l'État</text>
+
+      <!-- Flux 1 -->
+      <line x1="440" y1="140" x2="440" y2="196" stroke="#7d938a" stroke-width="1.4" marker-start="url(#fu)" marker-end="url(#fd)"/>
+      <text x="458" y="172" class="lbl">REST / JSON · Jetons d'API · Journal d'audit</text>
+
+      <!-- Niveau 2 : connecteur -->
+      <rect x="200" y="204" width="480" height="62" rx="10" fill="#ffffff" stroke="#3a75c4" stroke-width="1.8"/>
+      <text x="440" y="230" text-anchor="middle" class="t1">ERPGabon API Connector</text>
+      <text x="440" y="250" text-anchor="middle" class="t2">Passerelle d'intégration — flux entrants et sortants, documentés et sécurisés</text>
+
+      <!-- Flux 2 -->
+      <line x1="440" y1="274" x2="440" y2="330" stroke="#7d938a" stroke-width="1.4" marker-start="url(#fu)" marker-end="url(#fd)"/>
+      <text x="458" y="306" class="lbl">API REST native de la plateforme</text>
+
+      <!-- Niveau 3 : cœur -->
+      <rect x="60" y="338" width="760" height="168" rx="12" fill="#ffffff" stroke="#009e60" stroke-width="2"/>
+      <text x="440" y="368" text-anchor="middle" class="t1">ERPGabon — le cœur de gestion</text>
+      <text x="440" y="388" text-anchor="middle" class="t2">Socle ERP open source (licence MIT) + application de localisation gabonaise</text>
+      <rect x="84" y="404" width="164" height="42" class="bx" rx="8"/>
+      <text x="166" y="424" text-anchor="middle" class="t3">Comptabilité</text>
+      <text x="166" y="439" text-anchor="middle" class="t2">SYSCOHADA</text>
+      <rect x="268" y="404" width="164" height="42" class="bx" rx="8"/>
+      <text x="350" y="424" text-anchor="middle" class="t3">Fiscalité</text>
+      <text x="350" y="439" text-anchor="middle" class="t2">TVA 18 % · E-facture</text>
+      <rect x="452" y="404" width="164" height="42" class="bx" rx="8"/>
+      <text x="534" y="424" text-anchor="middle" class="t3">Paie</text>
+      <text x="534" y="439" text-anchor="middle" class="t2">CNSS · CNAMGS</text>
+      <rect x="636" y="404" width="164" height="42" class="bx" rx="8"/>
+      <text x="718" y="424" text-anchor="middle" class="t3">Ventes · Stocks</text>
+      <text x="718" y="439" text-anchor="middle" class="t2">CRM · Devis · Inventaire</text>
+      <text x="440" y="482" text-anchor="middle" class="t2">XAF · Interface en Français · Multi-entreprises · Rôles et permissions · Piste d'audit</text>
+
+      <!-- Flux 3 -->
+      <line x1="440" y1="514" x2="440" y2="548" stroke="#7d938a" stroke-width="1.4" marker-end="url(#fd)"/>
+      <text x="458" y="536" class="lbl">Déploiement</text>
+
+      <!-- Niveau 4 : hébergement (groupé) -->
+      <text x="80" y="568" class="grp">HÉBERGEMENT AU CHOIX</text>
+      <rect x="60" y="576" width="760" height="70" rx="12" fill="none" stroke="#c3d4ca" stroke-width="1.3" stroke-dasharray="6 5"/>
+      <rect x="84" y="590" width="220" height="42" class="bx" rx="8"/>
+      <text x="194" y="616" text-anchor="middle" class="t3">SaaS</text>
+      <rect x="330" y="590" width="220" height="42" class="bx" rx="8"/>
+      <text x="440" y="616" text-anchor="middle" class="t3">Sur site (on-premise)</text>
+      <rect x="576" y="590" width="224" height="42" class="bx" rx="8"/>
+      <text x="688" y="609" text-anchor="middle" class="t3">Datacenter souverain</text>
+      <text x="688" y="624" text-anchor="middle" class="t2">au Gabon</text>
+    </svg>
   </section>
 
   <section>
@@ -160,8 +285,11 @@
       <div class="phase">
         <div class="num">3</div>
         <h3>Déploiement à l'échelle</h3>
-        <p>Connecteurs réels (DGI, Airtel/Moov Money, banques), hébergement souverain,
-        formation et certification, extension CEMAC.</p>
+        <p>Connecteurs réels (DGI, Airtel/Moov Money, banques), facturation électronique
+        homologuée, hébergement souverain, formation et certification, extension CEMAC —
+        et une couche d'intelligence artificielle : grâce au protocole ouvert MCP,
+        l'ERP pourra être interrogé en langage naturel (« Quel est mon chiffre d'affaires
+        du mois ? ») par les assistants IA de nouvelle génération.</p>
       </div>
     </div>
   </section>
@@ -169,10 +297,18 @@
 
 <footer>
   <p><strong>Challenges &amp; Performances Consultants</strong> — Libreville, Gabon</p>
+  <p>Albert Nanga · Président · Libreville</p>
   <p>Alpha Lossangoyi-Nanga · Expert Technique ERP &amp; Business Intelligence</p>
+
+  <!-- CONTACT — basculer sur contact@erpgabon.com dès que le domaine et la boîte sont actifs.
+       Ne pas activer avant : une adresse qui rebondit est pire qu'une adresse personnelle. -->
   <p style="margin-top:10px"><a href="mailto:a.lossangoyi@gmail.com">a.lossangoyi@gmail.com</a> ·
+     <!-- <a href="mailto:contact@erpgabon.com">contact@erpgabon.com</a> · -->
+     <!-- ⟦TÉLÉPHONE LIBREVILLE — à ajouter, plus convaincant que tous les liens ci-dessous⟧ -->
+     <!-- ⟦PAGE LINKEDIN ENTREPRISE C&P — à créer, remplit aussi le champ SITE sur Kimba⟧ -->
      <a href="https://www.linkedin.com/in/alphalossangoyi/" target="_blank" rel="noopener">LinkedIn</a> ·
-     <a href="https://github.com/AlphaLossangoyiNanga2" target="_blank" rel="noopener">GitHub</a></p>
+     <!-- DÉPÔT GITHUB (2/2) -->
+     <a href="https://github.com/ERPGabon/erpgabon" target="_blank" rel="noopener">GitHub</a></p>
   <p class="small">ERPGabon est une distribution indépendante construite sur les logiciels open source
   ERPNext et Frappe Framework (marques de Frappe Technologies Pvt. Ltd.). Données de démonstration fictives.</p>
 </footer>
